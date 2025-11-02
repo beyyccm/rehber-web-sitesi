@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>İletişim - Rehber Web Sitesi</title>
+</head>
+<body>
+    <!-- Navigasyon menüsü -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkinda.html">Hakkında</a></li>
+            <li><a href="servisler.html">Servisler</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <!-- İletişim bilgileri -->
+    <h2>İletişim Bilgilerimiz</h2>
+    <p>Bizimle aşağıdaki kanallardan iletişime geçebilirsiniz:</p>
+
+    <!-- İletişim listesi -->
+    <ul>
+        <li>Adres: Atatürk Caddesi No:123 Ankara/Türkiye</li>
+        <li>Telefon: +90 312 123 45 67</li>
+        <li>E-posta: info@rehberwebsitesi.com</li>
+        <li>Çalışma Saatleri: Hafta içi 09:00-18:00</li>
+    </ul>
+
+    <!-- İletişim formu -->
+    <h3>İletişim Formu</h3>
+    <form action="#" method="POST">
+        <!-- Ad alanı -->
+        <div>
+            <label for="ad">Adınız:</label><br>
+            <input type="text" id="ad" name="ad" required>
+        </div>
+
+        <!-- E-posta alanı -->
+        <div>
+            <label for="email">E-posta Adresiniz:</label><br>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <!-- Mesaj alanı -->
+        <div>
+            <label for="mesaj">Mesajınız:</label><br>
+            <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+        </div>
+
+        <!-- Gönder butonu -->
+        <div>
+            <button type="submit">Gönder</button>
+        </div>
+    </form>
+</body>
+</html>
